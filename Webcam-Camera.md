@@ -1,4 +1,4 @@
-![WebcamCamera](../img/WebcamCamera.png)
+![WebcamCamera](https://raw.githubusercontent.com/wiki/AR-Eye-Tracking-Toolkit/ARETT/img/WebcamCamera.png)
 
 The webcam camera consists of an Unity camera which approximates the position, rotation and projection matrix of the camera integrated into the HoloLens 2 device. It is disabled so it does not render the scene, instead it is used to calculate the gaze position on the image of the integrated camera. On enable it is attached to the main Unity camera with the configured relative position and rotation.
 

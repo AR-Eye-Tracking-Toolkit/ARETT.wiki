@@ -1,4 +1,4 @@
-![WebServer](../img/WebServer.png)
+![WebServer](https://raw.githubusercontent.com/wiki/AR-Eye-Tracking-Toolkit/ARETT/img/WebServer.png)
 
 The web server provides the control interface over HTTP.
 

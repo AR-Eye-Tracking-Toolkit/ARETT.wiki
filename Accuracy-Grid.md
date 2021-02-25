@@ -1,4 +1,4 @@
-![AccuracyGrid](../img/AccuracyGrid.png)
+![AccuracyGrid](https://raw.githubusercontent.com/wiki/AR-Eye-Tracking-Toolkit/ARETT/img/AccuracyGrid.png)
 
 3x3 grid of fixation targets at four different distances from the wearer.
 

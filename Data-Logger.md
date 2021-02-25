@@ -1,4 +1,4 @@
-![DataLogger](../img/DataLogger.png)
+![DataLogger](https://raw.githubusercontent.com/wiki/AR-Eye-Tracking-Toolkit/ARETT/img/DataLogger.png)
 
 The data logger logs newly processed gaze data from the data provider to disk.
 

@@ -1,4 +1,4 @@
-![Configuration](../img/Configuration.png)
+![Configuration](https://raw.githubusercontent.com/wiki/AR-Eye-Tracking-Toolkit/ARETT/img/Configuration.png)
 
 Attached to the root game object of the prefab is a configuration script to make project configuration easier.
 

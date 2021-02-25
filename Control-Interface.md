@@ -1,10 +1,10 @@
-![ControlInterface](../img/ControlInterface.png)
+![ControlInterface](https://raw.githubusercontent.com/wiki/AR-Eye-Tracking-Toolkit/ARETT/img/ControlInterface.png)
 
 All functions of the toolkit can be controlled using the control interface provided by the integrated web server.
 
 # Accessing the Control Interface
 
-The control interface can be accessed using a web browser using the IP address of the device on which the toolkit runs and the port configured in the [web server](Eye-Tracking-Prefab/Web-Server).
+The control interface can be accessed using a web browser using the IP address of the device on which the toolkit runs and the port configured in the [web server](Web-Server).
 
 The default port is `8080` so that the control interface is accessible, when running on the local machine, at [http://127.0.0.1:8080/](http://127.0.0.1:8080/).
 
@@ -13,14 +13,14 @@ The default port is `8080` so that the control interface is accessible, when run
 
 ## Update
 
-<!--- ![Update](../img/ControlInterface/Update.png) --->
+<!--- ![Update](https://raw.githubusercontent.com/wiki/AR-Eye-Tracking-Toolkit/ARETT/img/ControlInterface/Update.png) --->
 <img src="../img/ControlInterface/Update.png" width="200">
 
 The interface is automatically updated in the background every 2 seconds.
 
 ## Current Participant
 
-<!--- ![Participant](../img/ControlInterface/Participant.png) --->
+<!--- ![Participant](https://raw.githubusercontent.com/wiki/AR-Eye-Tracking-Toolkit/ARETT/img/ControlInterface/Participant.png) --->
 <img src="../img/ControlInterface/Participant.png" width="350">
 
 The current participant name is displayed in the cyan box. Below the name the current participant status is displayed, indicating whether the eyes API is available on the device (i.e. the permissions are set up correctly) and if a valid calibration exists for this user.
@@ -31,7 +31,7 @@ The participant name can be set using the input field below the current name.
 
 ## Current Recording
 
-<!--- ![Recording](../img/ControlInterface/Recording.png) --->
+<!--- ![Recording](https://raw.githubusercontent.com/wiki/AR-Eye-Tracking-Toolkit/ARETT/img/ControlInterface/Recording.png) --->
 <img src="../img/ControlInterface/Recording.png" width="350">
 
 The current recording name is displayed in the cyan box and can be changed using the input field below the recording information.
@@ -42,7 +42,7 @@ A recording can be started or stopped using the main button at the bottom of the
 
 ## Tools
 
-<!--- ![Tools](../img/ControlInterface/Tools.png) --->
+<!--- ![Tools](https://raw.githubusercontent.com/wiki/AR-Eye-Tracking-Toolkit/ARETT/img/ControlInterface/Tools.png) --->
 <img src="../img/ControlInterface/Tools.png" width="450">
 
 
@@ -58,7 +58,7 @@ This button en-/disables the [highlighting layer](Layers#highlighting-layer) on 
 
 ## Information Log
 
-<!--- ![Log](../img/ControlInterface/Log.png) --->
+<!--- ![Log](https://raw.githubusercontent.com/wiki/AR-Eye-Tracking-Toolkit/ARETT/img/ControlInterface/Log.png) --->
 <img src="../img/ControlInterface/Log.png" width="450">
 
 During a recording the application can add information to the recording log using a log function. The logged information is displayed here and e.g. can make it possible for the conductor to identify at which stage of an experiment the participant currently is.

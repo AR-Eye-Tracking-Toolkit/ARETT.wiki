@@ -1,6 +1,6 @@
 # Export Location
 
-The log files are written either to the documents folder when running on the HoloLens 2 or in the [persistentDataPath](https://docs.unity3d.com/ScriptReference/Application-persistentDataPath.html) as provided by Unity.  Which folder is used can be configured in the [data logger](Eye-Tracking-Prefab/Data-Logger).
+The log files are written either to the documents folder when running on the HoloLens 2 or in the [persistentDataPath](https://docs.unity3d.com/ScriptReference/Application-persistentDataPath.html) as provided by Unity.  Which folder is used can be configured in the [data logger](Data-Logger).
 
 The documents folder on the HoloLens is accessible over USB. The app data folder as well as the documents folder is accessible over the network using the file explorer in the [Windows Device Portal](https://docs.microsoft.com/de-de/windows/uwp/debug-test-perf/device-portal).
 
@@ -48,5 +48,5 @@ Additional information about the recording is additionally save into a JSON form
 | startTime | Time at the start of the recording |
 | stopTime | Time at the end of the recording |
 | recordingDuration | Duration of the recording |
-| positionLoggedGameObjectNames | Names of the game objects for which the position was logged during recording (configured in the [data provider](Eye-Tracking-Prefab/Data-Provider#gameobjects-to-log)) |
+| positionLoggedGameObjectNames | Names of the game objects for which the position was logged during recording (configured in the [data provider](Data-Provider#gameobjects-to-log)) |
 | infoLogs | List of information which was logged during recording, either from the application or manually using the [control interface](Control-Interface#information-log).<br>**Data Format:** [_Readable timestamp_, _Unix timestamp_] _log string_ |

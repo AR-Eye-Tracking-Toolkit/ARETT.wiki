@@ -1,4 +1,4 @@
-ARETT makes use of multiple Unity layers to separate different functionalities of the toolkit. For each project these layers need to be configured once which can be done using the [configuration script](Eye-Tracking-Prefab/Configuration) included in the [eye tracking prefab](Eye-Tracking-Prefab/Prefab-Overview).
+ARETT makes use of multiple Unity layers to separate different functionalities of the toolkit. For each project these layers need to be configured once which can be done using the [configuration script](Configuration) included in the [eye tracking prefab](Prefab-Overview).
 
 ## Layer Types
 
@@ -26,13 +26,13 @@ _Default name:_ EyeTrackingVis
 
 ### Highlighting Layer
 
-This layer can be shown/hidden from the [control interface](Eye-Tracking-Prefab/Web-Server) and is free to be used by the implementing project. One use case could be highlighting the current placement and size of AOIs, either during development or while conducting a study to verify correct placement.
+This layer can be shown/hidden from the [control interface](Web-Server) and is free to be used by the implementing project. One use case could be highlighting the current placement and size of AOIs, either during development or while conducting a study to verify correct placement.
 
 _Default name:_ EyeTrackingCheck
 
 ### Accuracy Grid
 
-This layer contains the [accuracy grid](Eye-Tracking-Prefab/Accuracy-Grid) which can be displayed at different distances using the [control interface](Eye-Tracking-Prefab/Web-Server).
+This layer contains the [accuracy grid](Accuracy-Grid) which can be displayed at different distances using the [control interface](Web-Server).
 
 Whenever the accuracy grid is triggered to be displayed, the culling mask of the main camera is modified so that only the accuracy grid layer is visible. When the grid is hidden again, the old culling mask of the main camera is restored.
 
@@ -40,6 +40,6 @@ _Default name:_ EyeTrackingAccuracy
 
 ## Layer Names
 
-The layer names are defined in the [data provider](Eye-Tracking-Prefab/Data-Provider) and the [accuracy grid](Eye-Tracking-Prefab/Accuracy-Grid). They can be changed to another name and in case of the layers in the data provider it is also possible to define multiple layers for each functionality.
+The layer names are defined in the [data provider](Data-Provider) and the [accuracy grid](Accuracy-Grid). They can be changed to another name and in case of the layers in the data provider it is also possible to define multiple layers for each functionality.
 
 **Important:** If the layer names are changed it is also necessary to update the corresponding elements in the prefab to the new layer. Most importantly the accuracy grid might need to be updated.
