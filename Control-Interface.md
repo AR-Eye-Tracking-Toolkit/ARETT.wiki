@@ -56,6 +56,12 @@ The distance in which the accuracy grid is displayed can be selected with the fo
 
 This button en-/disables the [highlighting layer](Layers#highlighting-layer) on the device. Depending on the configuration of the layer in the current application this e.g. highlights all active AOIs in the scene to check their placement.
 
+### Launch ET Calibration
+
+This button launches the eye-tracking calibration when running on the Microsoft HoloLens 2.
+
+**Important:** Launching the calibration will suspend the currently running application. After calibration, the user is returned to the HoloLens environment and does not automatically return to the previously running application. Instead the application has to be restarted.
+
 ## Information Log
 
 <!--- ![Log](https://raw.githubusercontent.com/wiki/AR-Eye-Tracking-Toolkit/ARETT/img/ControlInterface/Log.png) --->
