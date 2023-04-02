@@ -10,7 +10,7 @@
 
 4. When ARETT is added the first time, the configuration should be checked using the [configuration](Configuration) in the eye tracking prefab. Most important is the layer setup for both the project in general as well as the main camera.
 
-5. The [control interface](Web-Server) is accessible per default over HTTP on port 8080. For example when running in the Unity Editor it can be accessed at [http://127.0.0.1:8080/](http://127.0.0.1:8080/). When running on a device the IP address has to be changed to the address of the device.
+5. The [control interface](Control-Interface) is accessible per default over HTTP on port 8080. For example when running in the Unity Editor it can be accessed at [http://127.0.0.1:8080/](http://127.0.0.1:8080/). When running on a device the IP address has to be changed to the address of the device.
 
 # Control Interface
 
