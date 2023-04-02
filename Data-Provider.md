@@ -11,7 +11,7 @@ Contains settings regarding data access and processing:
 * _Fetch Data Sleep Ms:_ Time in milliseconds in which rate the data access layer checks for new gaze data.
 * _Eye Tracking AOI Layers_: Unity layers that should be used when checking for an AOI hit. This can be customized if more complex definitions are needed (see [layers](Layers#eye-tracking-aoi-layer)).
 * _Eye Tracking Vis Layers_: Unity layers that contain visualizations of eye tracking data and should be ignored when processing gaze data (see [layers](Layers#eye-tracking-visualization-layer)).
-* _Eye Tracking Check Layers_: Unity layers that contain highlighting of AOIs and should be ignored for eye tracking processing. These layers can be shown/hidden via the [control interface](Web-Server), e.g. to check the alignment of AOIs (see [layers](Layers#highlighting-layer)).
+* _Eye Tracking Check Layers_: Unity layers that contain highlighting of AOIs and should be ignored for eye tracking processing. These layers can be shown/hidden via the [control interface](Control-Interface), e.g. to check the alignment of AOIs (see [layers](Layers#highlighting-layer)).
 * _Gaze Point Vis_: Game Object used to visualize the current gaze point.
 * _Webcam Camera_: The Unity camera used to approximate the gaze position on the image of the camera integrated into the HoloLens 2 device.
 
