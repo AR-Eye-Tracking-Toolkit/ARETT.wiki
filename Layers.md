@@ -26,13 +26,13 @@ _Default name:_ EyeTrackingVis
 
 ### Highlighting Layer
 
-This layer can be shown/hidden from the [control interface](Web-Server) and is free to be used by the implementing project. One use case could be highlighting the current placement and size of AOIs, either during development or while conducting a study to verify correct placement.
+This layer can be shown/hidden from the [control interface](Control-Interface) and is free to be used by the implementing project. One use case could be highlighting the current placement and size of AOIs, either during development or while conducting a study to verify correct placement.
 
 _Default name:_ EyeTrackingCheck
 
 ### Accuracy Grid
 
-This layer contains the [accuracy grid](Accuracy-Grid) which can be displayed at different distances using the [control interface](Web-Server).
+This layer contains the [accuracy grid](Accuracy-Grid) which can be displayed at different distances using the [control interface](Control-Interface).
 
 Whenever the accuracy grid is triggered to be displayed, the culling mask of the main camera is modified so that only the accuracy grid layer is visible. When the grid is hidden again, the old culling mask of the main camera is restored.
 
